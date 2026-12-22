@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Aggregate Solutions | Construction Estimation</title>
+<meta name="claude:search" content="Website for The Aggregate Solutions, a construction estimation and quantity takeoff company serving the US and Australia. Four pages: Home with an animated sample takeoff drawing, Services listed by trade division, Projects with filters, and Contact with a quote form. Styled like a construction drawing sheet with a blueprint-blue and highlighter-yellow palette.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f2f4f6;--surf:#fff;--ink:#0c2340;--text:#1b2a3d;--muted:#5a6a7e;--line:#cfd6df;--bp:#1f4e8c;--hl:#f2c200;--hlink:#0c2340;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0a1626;--surf:#0f2038;--ink:#e9eef5;--text:#d5dde8;--muted:#93a3b8;--line:#243854;--bp:#7fb0ff;--hlink:#0c2340}}
+:root[data-theme="dark"]{--paper:#0a1626;--surf:#0f2038;--ink:#e9eef5;--text:#d5dde8;--muted:#93a3b8;--line:#243854;--bp:#7fb0ff;--hlink:#0c2340}
+*,*::before,*::after{box-sizing:inherit;margin:0;padding:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--paper);color:var(--text);font:400 17px/1.6 "IBM Plex Sans",Arial,sans-serif;min-height:100%}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;color:var(--ink);line-height:1.05;font-weight:600}
+h1{font-size:clamp(40px,7vw,68px);font-weight:700}
+h2{font-size:clamp(28px,4vw,38px);margin-bottom:14px}
+h3{font-size:24px;margin-bottom:6px}
+a{color:var(--bp)}
+:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--paper);border-bottom:2px solid var(--ink);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding:12px 24px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:700 26px/1 "Barlow Condensed","Arial Narrow",sans-serif}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--ink);font-weight:500;padding:6px 14px;border:2px solid transparent}
+nav a:hover{border-color:var(--line)}
+nav a.cur{border-color:var(--ink);background:var(--hl);color:var(--hlink)}
+.page{display:none;max-width:1120px;margin:auto;padding:48px 24px 90px}
+.page.on{display:block;animation:pg .35s ease}
+@keyframes pg{from{opacity:0;transform:translateY(8px)}}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:36px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.head p{max-width:560px;color:var(--muted);margin-top:12px}
+.tb{border:2px solid var(--ink);padding:6px 14px;font-size:14px;color:var(--ink);background:var(--surf)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.hero p{max-width:480px;margin:18px 0 28px;font-size:19px}
+.btn{display:inline-block;padding:13px 26px;font:600 16px "IBM Plex Sans",sans-serif;text-decoration:none;border:2px solid var(--ink);cursor:pointer;background:var(--hl);color:var(--hlink);margin:0 10px 10px 0;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.alt{background:transparent;color:var(--ink)}
+.plan{background:var(--surf);border:2px solid var(--ink);padding:10px}
+.plan svg{width:100%;height:auto;display:block}
+.d{fill:none;stroke:var(--ink);stroke-width:2.5;stroke-dasharray:1;stroke-dashoffset:1;animation:dr 1.6s ease forwards}
+.d.b{animation-delay:.7s;stroke-width:1.5}.d.c{animation-delay:1.3s;stroke:var(--bp);stroke-width:1.2}
+@keyframes dr{to{stroke-dashoffset:0}}
+.f{opacity:0;animation:fi .7s ease forwards}
+@keyframes fi{to{opacity:1}}
+.t{font:600 13px "IBM Plex Sans",sans-serif;fill:var(--ink);opacity:0;animation:fi .6s ease forwards}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;margin-top:64px;border-top:2px solid var(--ink)}
+.cols>div{padding:22px 24px 8px 0}
+.cols>div+div{padding-left:24px;border-left:1px solid var(--line)}
+.cols p,.rows p{color:var(--muted);font-size:16px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-top:20px;counter-reset:s}
+.steps div{background:var(--surf);border:1px solid var(--line);border-top:4px solid var(--bp);padding:18px;counter-increment:s}
+.steps div::before{content:counter(s);font:700 30px "Barlow Condensed",sans-serif;color:var(--bp);display:block}
+.steps p{font-size:15px;color:var(--muted)}
+.band{margin-top:70px;background:var(--ink);color:var(--paper);padding:36px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.band h2{color:var(--paper);margin:0}
+.row{display:grid;grid-template-columns:110px 1fr 1.4fr;gap:8px 24px;padding:20px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.row b{font:700 26px "Barlow Condensed",sans-serif;color:var(--bp)}
+.row h3{margin:0}.row p{color:var(--muted);font-size:16px}
+.list{margin:20px 0 0 20px}.list li{margin-bottom:6px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.chips button{font:500 15px "IBM Plex Sans",sans-serif;padding:7px 18px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.chips button.on{background:var(--ink);color:var(--paper)}
+.pj{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.pj article{background:var(--surf);border:1px solid var(--line);border-top:5px solid var(--ink);padding:22px;transition:border-color .2s}
+.pj article:hover{border-top-color:var(--hl)}
+.pj article[hidden]{display:none}
+.pj small{color:var(--bp);font-weight:600}
+.pj p{color:var(--muted);font-size:16px;margin-top:6px}
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:44px}
+.contact a.big{display:block;font:600 24px "Barlow Condensed",sans-serif;margin:2px 0 18px;word-break:break-all}
+form{background:var(--surf);border:2px solid var(--ink);padding:24px}
+label{display:block;font-weight:500;font-size:15px;margin:0 0 14px}
+input,select,textarea{display:block;width:100%;margin-top:5px;padding:10px;font:400 16px "IBM Plex Sans",sans-serif;background:var(--paper);color:var(--text);border:1px solid var(--muted)}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:600;color:var(--ink)}
+details p{margin-top:8px;color:var(--muted)}
+footer{border-top:2px solid var(--ink);padding:24px;text-align:center;font-size:14px;color:var(--muted)}
+.wa{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));width:58px;height:58px;border-radius:50%;background:#25d366;border:2px solid var(--ink);display:flex;align-items:center;justify-content:center;z-index:12}
+@media (max-width:760px){.hero,.contact{grid-template-columns:1fr}.row{grid-template-columns:1fr}.page{padding-top:32px}.cols>div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}header{padding:10px 16px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.d{stroke-dashoffset:0}.f,.t{opacity:1}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#home"><svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="18" width="12" height="12" fill="#1f4e8c"/><rect x="16" y="18" width="12" height="12" fill="#0c2340" stroke="#f2c200" stroke-width="2"/><rect x="9" y="4" width="12" height="12" fill="#f2c200"/></svg>The Aggregate Solutions</a>
+<nav><a href="#home">Home</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section class="page" id="home">
+<div class="hero">
+<div>
+<h1>Accurate takeoffs. Clear estimates.</h1>
+<p>We prepare construction estimates and quantity takeoffs from your drawings, so you can bid and budget with confidence. Based on experience with US and Australian standards.</p>
+<a class="btn" href="#contact">Get a free quote</a><a class="btn alt" href="#services">See our services</a>
+</div>
+<div class="plan" aria-label="Animated sample takeoff drawing">
+<svg viewBox="0 0 400 300" role="img" aria-label="Floor plan with measured quantities">
+<rect class="f" style="animation-delay:2s;fill:#f2c200;fill-opacity:.45" x="42" y="52" width="156" height="116"/>
+<rect class="f" style="animation-delay:2.4s;fill:#1f4e8c;fill-opacity:.3" x="202" y="52" width="156" height="116"/>
+<rect class="f" style="animation-delay:2.8s;fill:#f2c200;fill-opacity:.25" x="122" y="172" width="236" height="66"/>
+<rect class="d" pathLength="1" x="40" y="50" width="320" height="190"/>
+<path class="d b" pathLength="1" d="M200 50V170M40 170H360M120 170V240"/>
+<path class="d c" pathLength="1" d="M40 28H360M40 21V35M360 21V35"/>
+<text class="t" style="animation-delay:1.6s" x="200" y="20" text-anchor="middle">12.0 m</text>
+<text class="t" style="animation-delay:2.2s" x="120" y="114" text-anchor="middle">Slab 118 m²</text>
+<text class="t" style="animation-delay:2.6s" x="280" y="114" text-anchor="middle">Tile 42 m²</text>
+<text class="t" style="animation-delay:3s" x="240" y="210" text-anchor="middle">Block wall 86 m</text>
+<rect class="d c" pathLength="1" x="40" y="254" width="320" height="38"/>
+<text class="t" style="animation-delay:1.8s" x="52" y="278">Sample takeoff</text>
+<text class="t" style="animation-delay:1.8s" x="348" y="278" text-anchor="end">The Aggregate Solutions</text>
+</svg>
+</div>
+</div>
+<div class="cols">
+<div><h3>Quantity takeoffs</h3><p>Material quantities measured from your construction drawings, following industry standards.</p></div>
+<div><h3>Cost estimates</h3><p>Estimates that support budgeting, bidding, and project planning.</p></div>
+<div><h3>Trade-based estimates</h3><p>Separate estimates for architectural, structural, and finishing trades.</p></div>
+</div>
+<h2 style="margin-top:64px">How a project works</h2>
+<div class="steps">
+<div><h3>Send your drawings</h3><p>Email or message us the plans, specifications, and the scope you need priced.</p></div>
+<div><h3>We review the scope</h3><p>We check the documents and confirm anything unclear before we start.</p></div>
+<div><h3>Takeoff and pricing</h3><p>Quantities are measured, cross-checked, and turned into a cost estimate.</p></div>
+<div><h3>You receive the estimate</h3><p>A clear, organized estimate you can use to bid or budget.</p></div>
+</div>
+<div class="band"><h2>Send your drawings and get a clear estimate.</h2><a class="btn" style="margin:0" href="#contact">Contact us</a></div>
+</section>
+
+<section class="page" id="services">
+<div class="head"><div><h1>Services</h1><p>Estimating organized by trade division, so every part of the building is measured and priced on its own.</p></div><div class="tb">Sheet 2 of 4</div></div>
+<div class="rows">
+<div class="row"><b>Div 03</b><h3>Concrete</h3><p>Footings, slabs, columns, beams, and reinforcement quantities.</p></div>
+<div class="row"><b>Div 04</b><h3>Masonry</h3><p>Block, brick, and stone walls measured from plans and elevations.</p></div>
+<div class="row"><b>Div 05</b><h3>Metals</h3><p>Structural steel, framing members, and miscellaneous metals.</p></div>
+<div class="row"><b>Div 06</b><h3>Wood and carpentry</h3><p>Framing, trusses, millwork, and finish carpentry.</p></div>
+<div class="row"><b>Div 07</b><h3>Thermal and moisture</h3><p>Insulation, roofing, and waterproofing areas.</p></div>
+<div class="row"><b>Div 08</b><h3>Openings</h3><p>Doors, windows, glazing, and hardware schedules.</p></div>
+<div class="row"><b>Div 09</b><h3>Finishes</h3><p>Drywall, ceilings, flooring, tile, and paint.</p></div>
+<div class="row"><b>Div 22–26</b><h3>Plumbing, HVAC, and electrical</h3><p>Fixture, equipment, and run counts for the mechanical and electrical trades.</p></div>
+</div>
+<h2 style="margin-top:48px">What you receive</h2>
+<ul class="list"><li>Itemized quantity takeoffs, organized by trade</li><li>Cost estimates for budgeting and bidding</li><li>Assumptions and exclusions written out clearly</li><li>Fast turnaround, even on tight deadlines</li></ul>
+<div class="band"><h2>Not sure which trades you need?</h2><a class="btn" style="margin:0" href="#contact">Ask us</a></div>
+</section>
+
+<section class="page" id="projects">
+<div class="head"><div><h1>Projects</h1><p>The kinds of projects we estimate. Choose a type to filter the list.</p></div><div class="tb">Sheet 3 of 4</div></div>
+<div class="chips"><button class="on" data-f="all">All</button><button data-f="Residential">Residential</button><button data-f="Commercial">Commercial</button><button data-f="Industrial">Industrial</button></div>
+<div class="pj">
+<article data-t="Residential"><small>Residential</small><h3>Single-family homes</h3><p>Foundation to roof: concrete, framing, openings, and finishes.</p></article>
+<article data-t="Residential"><small>Residential</small><h3>Multi-unit housing</h3><p>Repeating unit takeoffs plus shared areas and stairs.</p></article>
+<article data-t="Commercial"><small>Commercial</small><h3>Retail and office fit-outs</h3><p>Partitions, ceilings, flooring, doors, and paint.</p></article>
+<article data-t="Commercial"><small>Commercial</small><h3>Mid-rise buildings</h3><p>Structure and building envelope quantities, floor by floor.</p></article>
+<article data-t="Industrial"><small>Industrial</small><h3>Warehouses and sheds</h3><p>Slabs, steel framing, roofing, and wall cladding.</p></article>
+<article data-t="Industrial"><small>Industrial</small><h3>External works</h3><p>Boundary walls, pavements, and site concrete.</p></article>
+</div>
+</section>
+
+<section class="page" id="contact">
+<div class="head"><div><h1>Contact</h1><p>Send your drawings and tell us what you need priced. We reply with a clear next step.</p></div><div class="tb">Sheet 4 of 4</div></div>
+<div class="contact">
+<div>
+<h3>Email</h3><a class="big" href="mailto:theaggregatesolutions01@gmail.com?Subject=Project%20Discussion">theaggregatesolutions01@gmail.com</a>
+<h3>WhatsApp</h3><a class="big" href="https://wa.me/923208060880" target="_blank" rel="noopener">+92 320 8060880</a>
+<h3 style="margin-top:28px">Common questions</h3>
+<details><summary>What should I send?</summary><p>PDF plans, specifications, any addenda, and a note on which trades you want priced.</p></details>
+<details><summary>Which regions do you work in?</summary><p>We have experience with construction standards and formats in the US and Australia.</p></details>
+<details><summary>How do I get a quote?</summary><p>Fill in the form, or email or message us directly with your drawings.</p></details>
+</div>
+<form id="f" onsubmit="return false">
+<h3>Request a free quote</h3>
+<label>Your name<input id="n" autocomplete="name"></label>
+<label>Service<select id="s"><option>Quantity takeoff</option><option>Cost estimate</option><option>Trade-based estimate</option><option>Not sure yet</option></select></label>
+<label>Project details<textarea id="m" rows="5" placeholder="Project type, location, trades, and deadline"></textarea></label>
+<a class="btn" id="em" href="#">Send by email</a><a class="btn alt" id="wa2" href="#" target="_blank" rel="noopener">Send on WhatsApp</a>
+</form>
+</div>
+</section>
+</main>
+<footer>© 2026 The Aggregate Solutions. All rights reserved.</footer>
+<a class="wa" href="https://wa.me/923208060880" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v14H8l-5 5z" fill="#fff"/></svg></a>
+<script>
+var P=[].slice.call(document.querySelectorAll(".page"));
+function route(){var h=(location.hash||"#home").slice(1);if(!P.some(function(p){return p.id===h}))h="home";
+P.forEach(function(p){p.classList.toggle("on",p.id===h)});
+[].forEach.call(document.querySelectorAll("nav a"),function(a){a.classList.toggle("cur",a.getAttribute("href")==="#"+h)});
+window.scrollTo(0,0)}
+window.addEventListener("hashchange",route);route();
+[].forEach.call(document.querySelectorAll(".chips button"),function(b){b.onclick=function(){
+[].forEach.call(document.querySelectorAll(".chips button"),function(x){x.classList.toggle("on",x===b)});
+[].forEach.call(document.querySelectorAll(".pj article"),function(a){a.hidden=b.dataset.f!=="all"&&a.dataset.t!==b.dataset.f})}});
+function upd(){var t="Name: "+n.value+"\nService: "+s.value+"\n\n"+m.value;
+em.href="mailto:theaggregatesolutions01@gmail.com?subject="+encodeURIComponent("Project Discussion")+"&body="+encodeURIComponent(t);
+wa2.href="https://wa.me/923208060880?text="+encodeURIComponent(t)}
+upd();f.addEventListener("input",upd);
+</script>
+</body>
+</html>
