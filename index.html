@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Aggregate Solutions | Construction Estimation</title>
+<meta name="claude:search" content="Website for The Aggregate Solutions, a construction estimation and quantity takeoff company serving clients in Australia, the USA, and the UK. Four pages: Home with an animated sample takeoff drawing, Services listed by trade with a slideshow beside each trade showing materials, a sample drawing, takeoff, BOQ, and pricing, including FF&E and bid proposals, Projects with filters and sample drawing, takeoff, and estimate slideshows, and Contact with a quote form, plus a question-and-answer chat box and a WhatsApp button. Styled like a construction drawing sheet with a modern blue palette.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f2f4f6;--surf:#fff;--ink:#0c2340;--text:#1b2a3d;--muted:#5a6a7e;--line:#cfd6df;--bp:#1f4e8c;--hl:#3db5f0;--hlink:#0c2340;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0a1626;--surf:#0f2038;--ink:#e9eef5;--text:#d5dde8;--muted:#93a3b8;--line:#243854;--bp:#7fb0ff;--hlink:#0c2340}}
+:root[data-theme="dark"]{--paper:#0a1626;--surf:#0f2038;--ink:#e9eef5;--text:#d5dde8;--muted:#93a3b8;--line:#243854;--bp:#7fb0ff;--hlink:#0c2340}
+*,*::before,*::after{box-sizing:inherit;margin:0;padding:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--paper);color:var(--text);font:400 17px/1.6 "IBM Plex Sans",Arial,sans-serif;min-height:100%}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;color:var(--ink);line-height:1.05;font-weight:600}
+h1{font-size:clamp(40px,7vw,68px);font-weight:700}
+h2{font-size:clamp(28px,4vw,38px);margin-bottom:14px}
+h3{font-size:24px;margin-bottom:6px}
+a{color:var(--bp)}
+:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--paper);border-bottom:2px solid var(--ink);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding:12px 24px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:700 26px/1 "Barlow Condensed","Arial Narrow",sans-serif}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--ink);font-weight:500;padding:6px 14px;border:2px solid transparent}
+nav a:hover{border-color:var(--line)}
+nav a.cur{border-color:var(--ink);background:var(--hl);color:var(--hlink)}
+.page{display:none;max-width:1120px;margin:auto;padding:48px 24px 90px}
+.page.on{display:block;animation:pg .35s ease}
+@keyframes pg{from{opacity:0;transform:translateY(8px)}}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:36px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.head p{max-width:560px;color:var(--muted);margin-top:12px}
+.tb{border:2px solid var(--ink);padding:6px 14px;font-size:14px;color:var(--ink);background:var(--surf)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.hero p{max-width:480px;margin:18px 0 28px;font-size:19px}
+.btn{display:inline-block;padding:13px 26px;font:600 16px "IBM Plex Sans",sans-serif;text-decoration:none;border:2px solid var(--ink);cursor:pointer;background:var(--hl);color:var(--hlink);margin:0 10px 10px 0;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.alt{background:transparent;color:var(--ink)}
+.plan{background:var(--surf);border:2px solid var(--ink);padding:10px}
+.plan svg{width:100%;height:auto;display:block}
+.d{fill:none;stroke:var(--ink);stroke-width:2.5;stroke-dasharray:1;stroke-dashoffset:1;animation:dr 1.6s ease forwards}
+.d.b{animation-delay:.7s;stroke-width:1.5}.d.c{animation-delay:1.3s;stroke:var(--bp);stroke-width:1.2}
+@keyframes dr{to{stroke-dashoffset:0}}
+.f{opacity:0;animation:fi .7s ease forwards}
+@keyframes fi{to{opacity:1}}
+.t{font:600 13px "IBM Plex Sans",sans-serif;fill:var(--ink);opacity:0;animation:fi .6s ease forwards}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;margin-top:64px;border-top:2px solid var(--ink)}
+.cols>div{padding:22px 24px 8px 0}
+.cols>div+div{padding-left:24px;border-left:1px solid var(--line)}
+.cols p,.rows p{color:var(--muted);font-size:16px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-top:20px;counter-reset:s}
+.steps div{background:var(--surf);border:1px solid var(--line);border-top:4px solid var(--bp);padding:18px;counter-increment:s}
+.steps div::before{content:counter(s);font:700 30px "Barlow Condensed",sans-serif;color:var(--bp);display:block}
+.steps p{font-size:15px;color:var(--muted)}
+.band{margin-top:70px;background:var(--ink);color:var(--paper);padding:36px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.band h2{color:var(--paper);margin:0}
+.row{display:grid;grid-template-columns:110px 1fr 1.4fr;gap:8px 24px;padding:20px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.row b{font:700 26px "Barlow Condensed",sans-serif;color:var(--bp)}
+.row h3{margin:0}.row p{color:var(--muted);font-size:16px}
+.list{margin:20px 0 0 20px}.list li{margin-bottom:6px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.chips button{font:500 15px "IBM Plex Sans",sans-serif;padding:7px 18px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.chips button.on{background:var(--ink);color:var(--paper)}
+.pj{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.pj article{background:var(--surf);border:1px solid var(--line);border-top:5px solid var(--ink);padding:22px;transition:border-color .2s}
+.pj article:hover{border-top-color:var(--hl)}
+.pj article[hidden]{display:none}
+.pj small{color:var(--bp);font-weight:600}
+.pj p{color:var(--muted);font-size:16px;margin-top:6px}
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:44px}
+.contact a.big{display:block;font:600 24px "Barlow Condensed",sans-serif;margin:2px 0 18px;word-break:break-all}
+form{background:var(--surf);border:2px solid var(--ink);padding:24px}
+label{display:block;font-weight:500;font-size:15px;margin:0 0 14px}
+input,select,textarea{display:block;width:100%;margin-top:5px;padding:10px;font:400 16px "IBM Plex Sans",sans-serif;background:var(--paper);color:var(--text);border:1px solid var(--muted)}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:600;color:var(--ink)}
+details p{margin-top:8px;color:var(--muted)}
+footer{border-top:2px solid var(--ink);padding:24px;text-align:center;font-size:14px;color:var(--muted)}
+.wa{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));width:58px;height:58px;border-radius:50%;background:#25d366;border:2px solid var(--ink);display:flex;align-items:center;justify-content:center;z-index:12}
+header{backdrop-filter:blur(8px);background:color-mix(in srgb,var(--paper) 88%,transparent)}
+.hc{margin:0;padding:8px 18px;font-size:15px}
+.hero{background-color:#0c2340;color:#fff;padding:56px;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:36px 36px;animation:gp 40s linear infinite}
+@keyframes gp{to{background-position:360px 360px,360px 360px}}
+.hero h1{color:#fff}.hero p{color:#c5d2e3}.hero .btn.alt{color:#fff;border-color:#fff}
+.mq{overflow:hidden;background:var(--hl);color:#0c2340;border:2px solid #0c2340;border-top:0}
+.mq div{display:flex;width:max-content;animation:mq 40s linear infinite}
+.mq span{padding:12px 28px;font:600 20px "Barlow Condensed",sans-serif;white-space:nowrap;border-right:1px solid rgba(12,35,64,.3)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.mk{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:20px}
+.mk div{background:var(--surf);border:1px solid var(--line);border-top:5px solid var(--bp);padding:26px;transition:transform .2s,box-shadow .2s}
+.mk div:nth-child(2){border-top-color:var(--hl)}.mk div:nth-child(3){border-top-color:var(--ink)}
+.mk div:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(12,35,64,.16)}
+.mk p{color:var(--muted);font-size:16px}
+.row{transition:background .2s,padding .2s}.row:hover{background:var(--surf);padding-left:14px}
+.pj article::before{content:"";display:block;height:96px;margin:-22px -22px 18px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.08) 0 1px,transparent 1px 24px),repeating-linear-gradient(0deg,rgba(255,255,255,.08) 0 1px,transparent 1px 24px),linear-gradient(135deg,#0c2340,#1f4e8c);background-size:auto,auto,200% 200%;transition:background-position .6s}
+.pj article:hover::before{background-position:0 0,0 0,100% 100%}
+.ft{background:#0c2340;color:#d5dde8;text-align:left;padding:48px 24px 24px;border-top:0}
+.ft>div{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:28px}
+.ft a{color:#d5dde8;display:block;margin:6px 0;text-decoration:none}.ft a:hover{color:var(--hl)}
+.ft b{color:#fff;display:block;margin-bottom:6px;font:600 20px "Barlow Condensed",sans-serif}
+.ft small{display:block;max-width:1120px;margin:30px auto 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.15);color:#93a3b8}
+.hero{border-radius:20px;background-image:radial-gradient(800px 380px at 85% 0,rgba(61,181,240,.32),transparent 70%),linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:auto,36px 36px,36px 36px;animation:gp2 40s linear infinite}
+@keyframes gp2{to{background-position:0 0,360px 360px,360px 360px}}
+.btn,.chips button,.tb,.plan,form,.pj article,.mk div,.steps div,input,select,textarea{border-radius:12px}
+nav a{border-radius:99px}.band{border-radius:18px}.mq{border-radius:0 0 14px 14px}
+.sl{position:relative;aspect-ratio:16/9;overflow:hidden;background:#0c2340;cursor:pointer;border-radius:12px}
+.s{position:absolute;inset:0;opacity:0;transform:translateX(28px) scale(1.04);transition:opacity .6s,transform .7s}
+.s.on{opacity:1;transform:none}.s.p{transform:translateX(-28px)}
+.s svg{width:100%;height:100%;display:block}
+.bg{fill:#0f2a52}.dr path{fill:none;stroke:#8fd3ff;stroke-width:2}
+.hi{fill:#3db5f0;fill-opacity:.28;stroke:#3db5f0;stroke-dasharray:4 3}
+.tag{fill:#3db5f0}.s text{font:600 11px 'IBM Plex Sans',sans-serif;fill:#e9f4ff}.tag+text{fill:#0c2340}
+.lb{position:absolute;left:10px;top:10px;z-index:2;background:#fff;color:#0c2340;font:600 12px 'IBM Plex Sans',sans-serif;padding:4px 10px;border-radius:99px}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+.show{position:sticky;top:110px}.show h3{margin-top:14px}.show p{color:var(--muted)}
+.svc .row{grid-template-columns:90px 1fr;cursor:pointer}.svc .row p{grid-column:2}
+.row.sel{background:var(--surf);box-shadow:inset 4px 0 0 var(--bp);padding-left:14px}
+.pj article{padding:0 0 22px;overflow:hidden;animation:pg .45s both}.pj article::before{display:none}
+.pj article>:not(.sl){margin-left:22px;margin-right:22px}.pj small{display:block;margin-top:16px}.pj .sl{border-radius:0}
+header{position:relative;top:auto}
+.steps div{border:1px solid var(--line);background:linear-gradient(180deg,rgba(61,181,240,.14),transparent 65%),var(--surf);transition:box-shadow .25s}
+.steps div:hover{box-shadow:0 18px 40px rgba(31,78,140,.22)}
+.steps div::before{content:'';display:block;width:46px;height:5px;border-radius:5px;background:linear-gradient(90deg,#3db5f0,#6a5cff);margin-bottom:14px;font-size:0}
+.s.m{background-image:none}.s.m::after{content:'';position:absolute;inset:0;box-shadow:inset 0 0 70px rgba(0,0,0,.5)}
+.s.dc{background-image:none;background-color:#f7f9fb}
+.s.dc text{fill:#16304f;font:600 9.5px 'IBM Plex Sans',sans-serif}.s.dc text.w{fill:#fff}
+.lb{box-shadow:0 2px 8px rgba(0,0,0,.3)}
+h1,h2{font-weight:800}h2{font-size:clamp(32px,5vw,54px)}.head h1{font-size:clamp(46px,7vw,80px)}
+header{border-bottom:0;box-shadow:0 8px 30px rgba(12,35,64,.1)}
+.head{border-bottom:2px solid;border-image:linear-gradient(90deg,#3db5f0,transparent) 1}
+.hero{position:relative;overflow:hidden;min-height:540px;padding:76px 60px}.hero>*{position:relative;z-index:1}
+.hero::before,.hero::after{content:'';position:absolute;border-radius:50%;filter:blur(50px);animation:fl 10s ease-in-out infinite alternate}
+.hero::before{width:460px;height:460px;right:-90px;top:-140px;background:#3db5f0;opacity:.4}
+.hero::after{width:380px;height:380px;left:30%;bottom:-200px;background:#6a5cff;opacity:.35;animation-delay:-4s}
+@keyframes fl{to{transform:translate(-70px,60px) scale(1.15)}}
+.hero h1{font-size:clamp(46px,8.5vw,96px);background:linear-gradient(95deg,#fff 30%,#8fd8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:20px}
+.mk div,.steps div,.pj article{box-shadow:0 12px 32px rgba(12,35,64,.1)}
+.rv{opacity:0;transform:translateY(28px) scale(.98);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.pj article{animation:none}
+.bg{fill:none}.s{background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:20px 20px}
+.sl{background-color:#0a2347;background-image:linear-gradient(135deg,#0a2347,#14478a)}
+.dr path{fill:rgba(61,181,240,.14);stroke:#9be0ff;filter:drop-shadow(0 0 5px #3db5f0)}.dr .gh{fill:none;opacity:.35;filter:none}
+.scan{fill:rgba(61,181,240,.28);animation:sc 2.6s linear infinite}@keyframes sc{from{transform:translateX(-30px)}to{transform:translateX(330px)}}
+.show{display:none}.svc{display:block}
+#services .row{display:grid;grid-template-columns:1.15fr 1fr;gap:6px 36px;align-items:center;padding:30px 0;cursor:default}
+#services .row .sl{grid-column:1;grid-row:1/4;box-shadow:0 18px 40px rgba(12,35,64,.28)}
+#services .row b,#services .row h3,#services .row p{grid-column:2}
+#services .row:nth-child(even){grid-template-columns:1fr 1.15fr}
+#services .row:nth-child(even) .sl{grid-column:2}
+#services .row:nth-child(even) b,#services .row:nth-child(even) h3,#services .row:nth-child(even) p{grid-column:1}
+#services .row.sel,#services .row:hover{background:none;box-shadow:none;padding:30px 0}
+#services .row h3{font-size:36px}
+@media (max-width:760px){.hero{min-height:0}#services .row,#services .row:nth-child(even){grid-template-columns:1fr}#services .row .sl,#services .row:nth-child(even) .sl,#services .row b,#services .row h3,#services .row p,#services .row:nth-child(even) b,#services .row:nth-child(even) h3,#services .row:nth-child(even) p{grid-column:1;grid-row:auto}}
+:root *{font-family:Inter,'Segoe UI',Arial,sans-serif}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.12}
+h2{font-size:clamp(28px,4vw,44px)}.head h1{font-size:clamp(38px,6vw,64px)}.hero h1{font-size:clamp(38px,6vw,72px)}
+h3,.contact h3{font-size:20px}.contact a.big{font-size:20px;font-weight:600;letter-spacing:-.01em}
+#services .row h3{font-size:28px}.mq span{font-size:15px}.row b{font-size:15px}
+.brand{gap:12px}.wm{display:flex;flex-direction:column;line-height:1}.wm b{font-size:23px;font-weight:800;letter-spacing:-.02em}.wm i{font-size:10.5px;font-style:normal;font-weight:600;letter-spacing:.42em;color:var(--bp);margin-top:5px}
+.s.r{background-image:linear-gradient(#78bdf0,#e4f2fc);background-color:#9bd0f3}
+@media (max-width:760px){.svc{grid-template-columns:1fr}.show{order:-1;position:static}}
+@media (max-width:760px){.hero{padding:28px 20px}.ft>div{grid-template-columns:1fr 1fr}.hc{display:none}}
+@media (max-width:760px){.hero,.contact{grid-template-columns:1fr}.row{grid-template-columns:1fr}.page{padding-top:32px}.cols>div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}header{padding:10px 16px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.d{stroke-dashoffset:0}.f,.t{opacity:1}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#home"><svg width='46' height='46' viewBox='0 0 48 48' aria-hidden='true'><defs><linearGradient id='lg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#6fd0ff'/><stop offset='1' stop-color='#1f6fd0'/></linearGradient></defs><rect width='48' height='48' rx='12' fill='#0c2340'/><rect x='1' y='1' width='46' height='46' rx='11' fill='none' stroke='url(#lg)' stroke-width='1.6'/><path d='M10 37L24 10l14 27' fill='none' stroke='url(#lg)' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><path d='M16.5 29h15' stroke='#fff' stroke-width='3.2' stroke-linecap='round'/><circle cx='24' cy='9.5' r='3' fill='#fff'/><path d='M7 42h34' stroke='#3db5f0' stroke-width='1.4' stroke-dasharray='2 3'/></svg><span class='wm'><b>The Aggregate</b><i>SOLUTIONS</i></span></a>
+<nav><a href="#home">Home</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav><a class="btn hc" href="#contact">Get a quote</a>
+</header>
+<main>
+<section class="page" id="home">
+<div class="hero">
+<div>
+<h1>Estimates you can bid on with confidence.</h1>
+<p>We prepare construction estimates and quantity takeoffs from your drawings, so you can bid and budget with confidence. Estimating for clients in Australia, the USA, and the UK.</p>
+<a class="btn" href="#contact">Get a free quote</a><a class="btn alt" href="#services">See our services</a>
+</div>
+<div class="plan" aria-label="Animated sample takeoff drawing">
+<svg viewBox="0 0 400 300" role="img" aria-label="Floor plan with measured quantities">
+<rect class="f" style="animation-delay:2s;fill:#3db5f0;fill-opacity:.45" x="42" y="52" width="156" height="116"/>
+<rect class="f" style="animation-delay:2.4s;fill:#1f4e8c;fill-opacity:.3" x="202" y="52" width="156" height="116"/>
+<rect class="f" style="animation-delay:2.8s;fill:#3db5f0;fill-opacity:.3" x="122" y="172" width="236" height="66"/>
+<rect class="d" pathLength="1" x="40" y="50" width="320" height="190"/>
+<path class="d b" pathLength="1" d="M200 50V170M40 170H360M120 170V240"/>
+<path class="d c" pathLength="1" d="M40 28H360M40 21V35M360 21V35"/>
+<text class="t" style="animation-delay:1.6s" x="200" y="20" text-anchor="middle">12.0 m</text>
+<text class="t" style="animation-delay:2.2s" x="120" y="114" text-anchor="middle">Slab 118 m²</text>
+<text class="t" style="animation-delay:2.6s" x="280" y="114" text-anchor="middle">Tile 42 m²</text>
+<text class="t" style="animation-delay:3s" x="240" y="210" text-anchor="middle">Block wall 86 m</text>
+<rect class="d c" pathLength="1" x="40" y="254" width="320" height="38"/>
+<text class="t" style="animation-delay:1.8s" x="52" y="278">Sample takeoff</text>
+<text class="t" style="animation-delay:1.8s" x="348" y="278" text-anchor="end">The Aggregate Solutions</text>
+</svg>
+</div>
+</div>
+<div class="mq" aria-hidden="true"><div><span>Concrete</span><span>Steel structures</span><span>Masonry</span><span>Lumber and framing</span><span>Roofing</span><span>Exterior and façade</span><span>Openings</span><span>Millwork</span><span>Finishes</span><span>MEP</span><span>FF&amp;E</span><span>Concrete</span><span>Steel structures</span><span>Masonry</span><span>Lumber and framing</span><span>Roofing</span><span>Exterior and façade</span><span>Openings</span><span>Millwork</span><span>Finishes</span><span>MEP</span><span>FF&amp;E</span></div></div>
+<div class="cols">
+<div><h3>Quantity takeoffs</h3><p>Material quantities measured from your construction drawings, following industry standards.</p></div>
+<div><h3>Cost estimates</h3><p>Estimates that support budgeting, bidding, and project planning.</p></div>
+<div><h3>Trade-based estimates</h3><p>Separate estimates for architectural, structural, and finishing trades.</p></div>
+<div><h3>Bid proposals</h3><p>Proposals for contractors and subcontractors, with scope, exclusions, and pricing by trade.</p></div>
+</div>
+<h2 style="margin-top:64px">Estimating for your market</h2>
+<div class="mk">
+<div><h3>Australia</h3><p>Metric, trade-by-trade takeoffs, grouped the way Australian builders and subcontractors price work.</p></div>
+<div><h3>United States</h3><p>Takeoffs arranged by trade or by CSI division, in feet, inches, and square feet.</p></div>
+<div><h3>United Kingdom</h3><p>Metric, trade-by-trade quantities for UK contractors and subcontractors.</p></div>
+</div>
+<h2 style="margin-top:64px">How a project works</h2>
+<div class="steps">
+<div><h3>Send your drawings</h3><p>Email or message us the plans, specifications, and the scope you need priced.</p></div>
+<div><h3>We review the scope</h3><p>We check the documents and confirm anything unclear before we start.</p></div>
+<div><h3>Takeoff and pricing</h3><p>Quantities are measured, cross-checked, and turned into a cost estimate.</p></div>
+<div><h3>You receive the estimate</h3><p>A clear, organized estimate you can use to bid or budget.</p></div>
+</div>
+<div class="band"><h2>Send your drawings and get a clear estimate.</h2><a class="btn" style="margin:0" href="#contact">Contact us</a></div>
+</section>
+
+<section class="page" id="services">
+<div class="head"><div><h1>Services</h1><p>Estimating organized by trade, so every part of the building is measured and priced on its own. We can also arrange the same takeoff by CSI division for US bids.</p></div></div>
+<div class="rows">
+<div class="row"><b>Structure</b><h3>Concrete</h3><p>Footings, slabs, columns, beams, and reinforcement quantities.</p></div>
+<div class="row"><b>Structure</b><h3>Steel structures</h3><p>Structural steel, framing members, and miscellaneous metals.</p></div>
+<div class="row"><b>Structure</b><h3>Masonry</h3><p>Block, brick, and stone walls measured from plans and elevations.</p></div>
+<div class="row"><b>Structure</b><h3>Lumber and framing</h3><p>Wood framing, trusses, sheathing, and structural timber.</p></div>
+<div class="row"><b>Envelope</b><h3>Roofing</h3><p>Roof coverings, insulation, flashings, and waterproofing areas.</p></div>
+<div class="row"><b>Envelope</b><h3>Exterior and façade</h3><p>Cladding, siding, curtain wall, and exterior finishes.</p></div>
+<div class="row"><b>Envelope</b><h3>Openings</h3><p>Doors, windows, glazing, and hardware schedules.</p></div>
+<div class="row"><b>Interior</b><h3>Millwork</h3><p>Cabinets, casework, trim, and finish carpentry.</p></div>
+<div class="row"><b>Interior</b><h3>Finishes</h3><p>Drywall, ceilings, flooring, tile, and paint.</p></div>
+<div class="row"><b>Systems</b><h3>Plumbing, HVAC, and electrical</h3><p>Fixture, equipment, and run counts for the mechanical and electrical trades.</p></div>
+<div class="row"><b>Fit-out</b><h3>FF&amp;E</h3><p>Furniture, fixtures, and equipment: counts, schedules, and pricing for loose and fixed items.</p></div>
+</div>
+<h2 style="margin-top:48px">What you receive</h2>
+<ul class="list"><li>Itemized quantity takeoffs, organized by trade or by CSI division</li><li>Cost estimates for budgeting and bidding</li><li>Assumptions and exclusions written out clearly</li><li>Fast turnaround, even on tight deadlines</li></ul>
+<h2 style="margin-top:48px">For contractors and subcontractors</h2>
+<div class="mk"><div><h3>Bid proposals</h3><p>Scope of work, inclusions, exclusions, assumptions, and pricing by trade, ready for you to submit.</p></div><div><h3>Trade packages</h3><p>Takeoffs and pricing for only the trades you are bidding.</p></div><div><h3>Budget estimates</h3><p>Early numbers to help you decide whether to bid, and at what level.</p></div></div>
+<div class="band"><h2>Not sure which trades you need?</h2><a class="btn" style="margin:0" href="#contact">Ask us</a></div>
+</section>
+
+<section class="page" id="projects">
+<div class="head"><div><h1>Projects</h1><p>The kinds of projects we estimate. Choose a type to filter the list.</p></div></div>
+<div class="chips"><button class="on" data-f="all">All</button><button data-f="Residential">Residential</button><button data-f="Commercial">Commercial</button><button data-f="Industrial">Industrial</button></div>
+<div class="pj">
+<article data-t="Residential"><small>Residential</small><h3>Single-family homes</h3><p>Foundation to roof: concrete, framing, openings, and finishes.</p></article>
+<article data-t="Residential"><small>Residential</small><h3>Multi-unit housing</h3><p>Repeating unit takeoffs plus shared areas and stairs.</p></article>
+<article data-t="Commercial"><small>Commercial</small><h3>Retail and office fit-outs</h3><p>Partitions, ceilings, flooring, doors, and paint.</p></article>
+<article data-t="Commercial"><small>Commercial</small><h3>Mid-rise buildings</h3><p>Structure and building envelope quantities, floor by floor.</p></article>
+<article data-t="Industrial"><small>Industrial</small><h3>Warehouses and sheds</h3><p>Slabs, steel framing, roofing, and wall cladding.</p></article>
+<article data-t="Industrial"><small>Industrial</small><h3>External works</h3><p>Boundary walls, pavements, and site concrete.</p></article>
+</div>
+</section>
+
+<section class="page" id="contact">
+<div class="head"><div><h1>Contact</h1><p>Send your drawings and tell us what you need priced. We reply with a clear next step.</p></div></div>
+<div class="contact">
+<div>
+<h3>Email</h3><a class="big" href="mailto:theaggregatesolutions01@gmail.com?Subject=Project%20Discussion">theaggregatesolutions01@gmail.com</a>
+<h3>WhatsApp</h3><a class="big" href="https://wa.me/923208060880" target="_blank" rel="noopener">+92 320 8060880</a>
+<h3 style="margin-top:28px">Common questions</h3>
+<details><summary>What should I send?</summary><p>PDF plans, specifications, any addenda, and a note on which trades you want priced.</p></details>
+<details><summary>Which regions do you work in?</summary><p>We estimate projects in Australia, the USA, and the UK, using the measurement style of each market.</p></details>
+<details><summary>How do I get a quote?</summary><p>Fill in the form, or email or message us directly with your drawings.</p></details>
+</div>
+<form id="f" onsubmit="return false">
+<h3>Request a free quote</h3>
+<label>Your name<input id="n" autocomplete="name"></label>
+<label>Service<select id="s"><option>Quantity takeoff</option><option>Cost estimate</option><option>Trade-based estimate</option><option>Bid proposal</option><option>Not sure yet</option></select></label>
+<label>Project details<textarea id="m" rows="5" placeholder="Project type, location, trades, and deadline"></textarea></label>
+<a class="btn" id="em" href="#">Send by email</a><a class="btn alt" id="wa2" href="#" target="_blank" rel="noopener">Send on WhatsApp</a>
+</form>
+</div>
+</section>
+</main>
+<footer class="ft"><div><div><b>The Aggregate Solutions</b>Construction estimation and quantity takeoffs for Australia, the USA, and the UK.</div><div><b>Pages</b><a href="#home">Home</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div><div><b>Services</b><a href="#services">Quantity takeoffs</a><a href="#services">Cost estimation</a><a href="#services">Trade-based estimates</a><a href="#services">Bid proposals</a></div><div><b>Contact</b><a href="mailto:theaggregatesolutions01@gmail.com?Subject=Project%20Discussion">theaggregatesolutions01@gmail.com</a><a href="https://wa.me/923208060880" target="_blank" rel="noopener">WhatsApp</a></div></div><small>© 2026 The Aggregate Solutions. All rights reserved.</small></footer>
+<a class="wa" href="https://wa.me/923208060880" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width='34' height='34' viewBox='0 0 24 24' aria-hidden='true'><path fill='#fff' d='M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z'/></svg></a>
+<script>
+var P=[].slice.call(document.querySelectorAll(".page"));
+function route(){var h=(location.hash||"#home").slice(1);if(!P.some(function(p){return p.id===h}))h="home";
+P.forEach(function(p){p.classList.toggle("on",p.id===h)});
+[].forEach.call(document.querySelectorAll("nav a"),function(a){a.classList.toggle("cur",a.getAttribute("href")==="#"+h)});
+window.scrollTo(0,0)}
+window.addEventListener("hashchange",route);route();
+[].forEach.call(document.querySelectorAll(".chips button"),function(b){b.onclick=function(){
+[].forEach.call(document.querySelectorAll(".chips button"),function(x){x.classList.toggle("on",x===b)});
+[].forEach.call(document.querySelectorAll(".pj article"),function(a){a.hidden=b.dataset.f!=="all"&&a.dataset.t!==b.dataset.f})}});
+function upd(){var t="Name: "+n.value+"\nService: "+s.value+"\n\n"+m.value;
+em.href="mailto:theaggregatesolutions01@gmail.com?subject="+encodeURIComponent("Project Discussion")+"&body="+encodeURIComponent(t);
+wa2.href="https://wa.me/923208060880?text="+encodeURIComponent(t)}
+upd();f.addEventListener("input",upd);
+var D={h:`M60 150V90L160 40l100 50v60zM130 150v-40h40v40M80 105h30v25H80zM210 105h30v25h-30z`,m:`M80 150V50h160v100zM80 80h160M80 110h160M130 50v100M190 50v100`,f:`M40 40h240v110H40zM40 90h110M150 40v110M200 90h80M110 150v-20M230 90V70`,w:`M30 150V90l50-25v25l50-25v25l50-25v25l50-25v85z`,x:`M30 130h260M60 130v-30h40v30M140 130V90h40v40M220 130v-25h40v25M30 150h260`,c:`M40 130h240M40 150h240M120 130v-30h80v30M135 100V50M185 100V50`,s:`M60 150V70l100-35 100 35v80M60 70h200M110 150V70M210 150V70`,t:`M40 130h240M40 130L160 50l120 80M90 130l70-80 70 80M120 130l40-80 40 80`,k:`M40 40h240v110H40zM60 60h50v30H60zM140 60h30v30h-30zM200 60h60v20h-60zM60 110h40v25H60zM150 110h110v25H150z`};
+var L=[`Sample drawing`,`Sample takeoff`,`Sample estimate`];
+function sv(d,it,i){var a=`<svg viewBox='0 0 320 180' aria-hidden='true'><rect class='bg' width='320' height='180'/>`;
+if(i<2)a+=`<g class='dr'><path class='gh' transform='translate(8,-8)' d='${D[d]}'/><path d='${D[d]}'/></g><rect class='scan' width='26' height='180'/>`;
+if(i==1){a+=`<rect class='hi' x='60' y='40' width='130' height='90' rx='4'/>`;it.forEach(function(t,j){var p=t.split(`|`);a+=`<rect class='tag' x='196' y='${36+j*30}' width='112' height='22' rx='6'/><text x='203' y='${51+j*30}'>${p[0]} ${p[1]}</text>`})}
+if(i==2){a+=`<text x='20' y='30'>Item</text><text x='300' y='30' text-anchor='end'>Quantity</text>`;it.forEach(function(t,j){var p=t.split(`|`),y=62+j*38;a+=`<text x='20' y='${y}'>${p[0]}</text><text x='300' y='${y}' text-anchor='end'>${p[1]}</text><rect class='tag' x='20' y='${y+8}' width='${280-j*60}' height='5' rx='3'/>`})}
+return a+`</svg>`}
+function mk(d,it){return `<div class='sl' data-i='0'><span class='lb'>${L[0]}</span>`+[0,1,2].map(function(i){return `<div class='s${i?``:` on`}'>${sv(d,it,i)}</div>`}).join(``)+`</div>`}
+function go(e){var s=e.querySelectorAll(`.s`),c=+e.dataset.i,n=(c+1)%s.length;[].forEach.call(s,function(x,k){x.className=`s`+(x.className.indexOf(` m`)>0?` m`:x.className.indexOf(` dc`)>0?` dc`:x.className.indexOf(` r`)>0?` r`:``)+(k==n?` on`:k==c?` p`:``)});e.dataset.i=n;e.querySelector(`.lb`).textContent=s[n].dataset.l||L[n]}
+setInterval(function(){[].forEach.call(document.querySelectorAll(`.page.on .sl`),go)},3600);
+document.addEventListener(`click`,function(ev){var e=ev.target.closest&&ev.target.closest(`.sl`);if(e)go(e)});
+var PJ=[[`h`,[`Slab|118 m²`,`Framing|240 m²`,`Roofing|164 m²`]],[`m`,[`Concrete|620 m³`,`Block|1,150 m²`,`Doors|96 ea`]],[`f`,[`Partitions|310 m`,`Ceilings|420 m²`,`Doors|24 ea`]],[`m`,[`Slabs|2,400 m²`,`Facade|3,100 m²`,`Windows|210 ea`]],[`w`,[`Slab|4,800 m²`,`Steel|96 t`,`Cladding|3,900 m²`]],[`x`,[`Walls|240 m`,`Paving|1,300 m²`,`Concrete|85 m³`]]];
+
+var SV=[[`c`,[`Footings|96 m³`,`Slabs|420 m²`,`Rebar|18 t`]],[`s`,[`Columns|42 ea`,`Beams|1,150 m`,`Steel|64 t`]],[`m`,[`Block|1,150 m²`,`Brick|620 m²`,`Stone|90 m²`]],[`t`,[`Trusses|38 ea`,`Studs|2,400 m`,`Sheathing|860 m²`]],[`h`,[`Roof|640 m²`,`Insulation|640 m²`,`Flashing|210 m`]],[`m`,[`Cladding|1,900 m²`,`Glazing|420 m²`,`Sealant|960 m`]],[`f`,[`Doors|48 ea`,`Windows|62 ea`,`Hardware|48 sets`]],[`k`,[`Cabinets|86 m`,`Trim|1,400 m`,`Vanities|14 ea`]],[`f`,[`Drywall|2,800 m²`,`Flooring|1,900 m²`,`Paint|5,200 m²`]],[`f`,[`Fixtures|112 ea`,`Ducts|1,240 m`,`Lights|380 ea`]],[`k`,[`Chairs|260 ea`,`Desks|84 ea`,`Equipment|36 ea`]]];
+var rw=document.querySelectorAll(`#services .row`),r0=rw[0].parentNode,w=document.createElement(`div`),sh=document.createElement(`div`);w.className=`svc`;sh.className=`show`;r0.parentNode.insertBefore(w,r0);w.appendChild(r0);w.appendChild(sh);
+function pick(i,u){[].forEach.call(rw,function(x,k){x.classList.toggle(`sel`,k==i)});sh.innerHTML=mk(SV[i][0],SV[i][1])+`<h3>${rw[i].querySelector(`h3`).innerHTML}</h3><p>${rw[i].querySelector(`p`).innerHTML}</p>`;if(u&&matchMedia(`(max-width:760px)`).matches)sh.scrollIntoView({behavior:`smooth`,block:`center`})}
+[].forEach.call(rw,function(r,i){r.onclick=function(){pick(i,1)}});pick(0);
+document.body.insertAdjacentHTML(`afterbegin`,`<svg width='0' height='0' style='position:absolute' aria-hidden='true'><defs><pattern id='p-sh' width='28' height='16' patternUnits='userSpaceOnUse'><rect width='28' height='16' fill='#454b55'/><path d='M0 8h28M14 0v8M0 15.5h28M0 8v8' stroke='#20242a' stroke-width='1.4' fill='none'/><rect x='1' y='1' width='12' height='6' fill='#5a616d' opacity='.6'/></pattern><pattern id='p-mt' width='22' height='10' patternUnits='userSpaceOnUse'><rect width='22' height='10' fill='#9fb3c4'/><rect width='3' height='10' fill='#e3eef7'/><rect x='19' width='3' height='10' fill='#667b8e'/></pattern><pattern id='p-tp' width='60' height='40' patternUnits='userSpaceOnUse'><rect width='60' height='40' fill='#e9eef1'/><path d='M0 0h60M0 0v40' stroke='#bcc7ce'/><circle cx='10' cy='10' r='1.3' fill='#8f9ca5'/><circle cx='40' cy='30' r='1.3' fill='#8f9ca5'/></pattern><pattern id='p-cn' width='40' height='40' patternUnits='userSpaceOnUse'><rect width='40' height='40' fill='#9ba2a9'/><circle cx='8' cy='9' r='1.5' fill='#7f868d'/><circle cx='27' cy='14' r='1' fill='#b8bec4'/><circle cx='18' cy='31' r='1.6' fill='#7f868d'/><circle cx='34' cy='34' r='1' fill='#b8bec4'/></pattern><pattern id='p-br' width='32' height='16' patternUnits='userSpaceOnUse'><rect width='32' height='16' fill='#a4533c'/><path d='M0 0h32M0 8h32M0 0v8M16 0v8M8 8v8M24 8v8' stroke='#d8cbbd' stroke-width='1.4'/></pattern><pattern id='p-bl' width='48' height='24' patternUnits='userSpaceOnUse'><rect width='48' height='24' fill='#8e949b'/><path d='M0 0h48M0 12h48M0 0v12M24 12v12' stroke='#c9cdd1' stroke-width='1.4'/></pattern><pattern id='p-st' width='8' height='8' patternUnits='userSpaceOnUse'><rect width='8' height='8' fill='#566a80'/><path d='M0 1h8' stroke='#a3b6ca' stroke-width='2'/></pattern><pattern id='p-tm' width='60' height='18' patternUnits='userSpaceOnUse'><rect width='60' height='18' fill='#b88650'/><path d='M0 4c15-3 30 3 60 0M0 10c20 3 40-3 60 0M0 15c15-2 30 2 60 0' stroke='#8d6032' fill='none'/></pattern><pattern id='p-gl' width='36' height='48' patternUnits='userSpaceOnUse'><rect width='36' height='48' fill='#5fa8d3'/><path d='M0 0L36 48M36 0L0 20' stroke='#d6edff' opacity='.5'/><path d='M0 0h36v48' stroke='#2b4a63' stroke-width='3' fill='none'/></pattern><pattern id='p-tl' width='24' height='24' patternUnits='userSpaceOnUse'><rect width='24' height='24' fill='#e8e4dc'/><path d='M0 0h24v24' stroke='#b4ad9f' stroke-width='1.5' fill='none'/></pattern><pattern id='p-dw' width='20' height='20' patternUnits='userSpaceOnUse'><rect width='20' height='20' fill='#d9d3c8'/><circle cx='5' cy='6' r='.8' fill='#c5bfb3'/><circle cx='14' cy='15' r='.8' fill='#c5bfb3'/></pattern><pattern id='p-fb' width='6' height='6' patternUnits='userSpaceOnUse'><rect width='6' height='6' fill='#4b6a8c'/><path d='M0 0l6 6M6 0L0 6' stroke='#38557a' stroke-width='.8'/></pattern><pattern id='p-ins' width='30' height='20' patternUnits='userSpaceOnUse'><rect width='30' height='20' fill='#f3c9d6'/><path d='M0 5c8-5 14 5 30 0M0 15c8-5 14 5 30 0' stroke='#e39bb5' fill='none' stroke-width='2'/></pattern><pattern id='p-ht' width='6' height='6' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'><path d='M0 0v6' stroke='#a9bbcf'/></pattern></defs></svg>`);
+var $=function(n){return `$`+Math.round(n).toLocaleString(`en-US`)};
+var T=[[`Concrete`,`c`,[[`cn`,`Concrete slab on grade`],[`st`,`Reinforcement bars`],[`bl`,`Foundation walls`]],`FOUNDATION PLAN`,[[`Slab on grade 150 mm`,`m²`,420,38],[`Strip footings`,`m³`,96,210],[`Rebar supply and fix`,`t`,18,1450]]],[`Steel structures`,`s`,[[`st`,`Structural steel frame`],[`st`,`Beams and columns`],[`mt`,`Metal decking`]],`STRUCTURAL FRAMING`,[[`Columns`,`ea`,42,640],[`Beams`,`m`,1150,95],[`Steel decking`,`m²`,860,32]]],[`Masonry`,`m`,[[`br`,`Face brick`],[`bl`,`Concrete block wall`],[`cn`,`Stone veneer`]],`WALL ELEVATION`,[[`Block wall 200 mm`,`m²`,1150,46],[`Face brick`,`m²`,620,78],[`Stone veneer`,`m²`,90,140]]],[`Lumber and framing`,`t`,[[`tm`,`Dimensional lumber`],[`tm`,`Roof trusses`],[`tm`,`Plywood sheathing`]],`FRAMING PLAN`,[[`Wall studs`,`m`,2400,6],[`Roof trusses`,`ea`,38,310],[`Sheathing`,`m²`,860,14]]],[`Roofing`,`h`,[[`sh`,`Asphalt shingle roof`],[`mt`,`Standing seam metal roof`],[`tp`,`TPO flat roof`],[`ins`,`Roof insulation`]],`ROOF PLAN`,[[`Roof covering`,`m²`,640,42],[`Roof insulation`,`m²`,640,18],[`Flashing`,`m`,210,16]]],[`Exterior and façade`,`m`,[[`gl`,`Curtain wall glazing`],[`br`,`Brick cladding`],[`mt`,`Metal panel cladding`]],`FACADE ELEVATION`,[[`Cladding`,`m²`,1900,95],[`Curtain wall`,`m²`,420,380],[`Sealant`,`m`,960,7]]],[`Openings`,`f`,[[`gl`,`Aluminium windows`],[`tm`,`Timber doors`],[`st`,`Steel door frames`]],`OPENINGS PLAN`,[[`Doors`,`ea`,48,420],[`Windows`,`ea`,62,360],[`Hardware sets`,`set`,48,85]]],[`Millwork`,`k`,[[`tm`,`Cabinet millwork`],[`tm`,`Trim and casework`],[`dw`,`Laminate panels`]],`MILLWORK LAYOUT`,[[`Base cabinets`,`m`,86,420],[`Trim`,`m`,1400,9],[`Vanities`,`ea`,14,640]]],[`Finishes`,`f`,[[`tl`,`Floor tile`],[`dw`,`Painted drywall`],[`tm`,`Timber flooring`]],`FINISH PLAN`,[[`Drywall partitions`,`m²`,2800,28],[`Flooring`,`m²`,1900,45],[`Paint`,`m²`,5200,6]]],[`MEP`,`f`,[[`st`,`Ductwork and pipes`],[`dw`,`Electrical panels`],[`tl`,`Plumbing fixtures`]],`MEP LAYOUT`,[[`Plumbing fixtures`,`ea`,112,320],[`Ductwork`,`m`,1240,48],[`Light fittings`,`ea`,380,65]]],[`FF&E`,`k`,[[`fb`,`Upholstered seating`],[`tm`,`Desks and tables`],[`dw`,`Equipment`]],`FF&E LAYOUT`,[[`Chairs`,`ea`,260,180],[`Desks`,`ea`,84,520],[`Equipment`,`ea`,36,900]]]];
+var BG=`<rect width='320' height='180' fill='#f7f9fb'/>`;
+function tb(t){return `<rect x='176' y='150' width='138' height='24' fill='#fff' stroke='#16304f'/><text x='182' y='161' style='font-size:8px'>${t}</text><text x='182' y='170' style='font-size:6.5px;font-weight:400'>The Aggregate Solutions</text>`}
+function pl(k,t){return `<svg viewBox='0 0 320 180'>${BG}<path d='${D[k]}' fill='url(#p-ht)' stroke='#16304f' stroke-width='1.6'/><path d='M30 22H290M30 17v10M290 17v10' stroke='#c0392b'/><text x='160' y='15' text-anchor='middle' style='font-size:8px'>12 000</text>${tb(t)}</svg>`}
+function tk(k,it){var c=[`#3db5f0`,`#f5a524`,`#2ecc71`];return `<svg viewBox='0 0 320 180'>${BG}<g transform='translate(6,30) scale(.62)'><path d='${D[k]}' fill='rgba(61,181,240,.35)' stroke='#1f7fc4' stroke-width='3'/></g>`+it.map(function(r,j){return `<rect x='212' y='${34+j*38}' width='8' height='8' fill='${c[j]}'/><text x='226' y='${42+j*38}'>${r[0]}</text><text x='226' y='${54+j*38}' style='font-weight:400'>${r[2].toLocaleString()} ${r[1]}</text>`}).join(``)+`</svg>`}
+function bq(n,it){var t=0,e=62+it.length*24,h=`<svg viewBox='0 0 320 180'>${BG}<text x='14' y='20' style='font-weight:700'>BILL OF QUANTITIES: ${n}</text><rect x='10' y='30' width='300' height='16' fill='#0c2340'/><text class='w' x='16' y='41'>Description</text><text class='w' x='176' y='41'>Unit</text><text class='w' x='208' y='41'>Qty</text><text class='w' x='244' y='41'>Rate</text><text class='w' x='304' y='41' text-anchor='end'>Amount</text>`;it.forEach(function(r,j){var y=62+j*24;t+=r[2]*r[3];h+=`<text x='16' y='${y}'>${r[0]}</text><text x='176' y='${y}'>${r[1]}</text><text x='208' y='${y}'>${r[2].toLocaleString()}</text><text x='244' y='${y}'>${$(r[3])}</text><text x='304' y='${y}' text-anchor='end'>${$(r[2]*r[3])}</text><path d='M10 ${y+7}H310' stroke='#cfd6df'/>`});return h+`<rect x='10' y='${e-6}' width='300' height='18' fill='#e3edf7'/><text x='16' y='${e+6}' style='font-weight:700'>Total</text><text x='304' y='${e+6}' text-anchor='end' style='font-weight:700'>${$(t)}</text></svg>`}
+function es(n,t){var o=t*.1,p=(t+o)*.08,Q=[[`Direct cost`,t],[`Overhead 10%`,o],[`Profit 8%`,p]];return `<svg viewBox='0 0 320 180'>${BG}<text x='14' y='20' style='font-weight:700'>COST ESTIMATE: ${n}</text>`+Q.map(function(r,j){var y=52+j*26;return `<text x='16' y='${y}'>${r[0]}</text><text x='304' y='${y}' text-anchor='end'>${$(r[1])}</text><path d='M10 ${y+8}H310' stroke='#cfd6df'/>`}).join(``)+`<rect x='10' y='130' width='300' height='32' rx='5' fill='#0c2340'/><text class='w' x='18' y='151' style='font-size:12px'>Total bid price</text><text class='w' x='302' y='151' text-anchor='end' style='font-size:13px'>${$(t+o+p)}</text></svg>`}
+function mk2(t){var ms=t[2],it=t[4],S=[],tot=0;it.forEach(function(r){tot+=r[2]*r[3]});ms.forEach(function(m){S.push([m[1],`<svg viewBox='0 0 320 180'><rect width='320' height='180' fill='url(#p-${m[0]})'/></svg>`])});S.push([`Sample drawing`,pl(t[1],t[3])],[`Sample takeoff`,tk(t[1],it)],[`Sample BOQ`,bq(t[0],it)],[`Sample estimate`,es(t[0],tot)]);return `<div class='sl' data-i='0'><span class='lb'>${S[0][0]}</span>`+S.map(function(s,i){return `<div class='s${i<ms.length?` m`:` dc`}${i?``:` on`}' data-l='${s[0]}'>${s[1]}</div>`}).join(``)+`</div>`}
+[].forEach.call(rw,function(r,i){r.insertAdjacentHTML(`afterbegin`,mk2(T[i]))});
+document.body.insertAdjacentHTML(`afterbegin`,`<svg width='0' height='0' style='position:absolute' aria-hidden='true'><defs><pattern id='p-wa' width='18' height='16' patternUnits='userSpaceOnUse' patternTransform='skewY(-30)'><rect width='18' height='16' fill='#e3dccf'/><rect x='3' y='3' width='9' height='8' fill='#5d8fb8'/></pattern><pattern id='p-wb' width='18' height='16' patternUnits='userSpaceOnUse' patternTransform='skewY(30)'><rect width='18' height='16' fill='#c9c2b4'/><rect x='3' y='3' width='9' height='8' fill='#46759b'/></pattern><pattern id='p-ga' width='14' height='12' patternUnits='userSpaceOnUse' patternTransform='skewY(-30)'><rect width='14' height='12' fill='#4f93c4'/><path d='M0 0h14M0 0v12' stroke='#d6edff' stroke-width='1.2'/></pattern><pattern id='p-gb' width='14' height='12' patternUnits='userSpaceOnUse' patternTransform='skewY(30)'><rect width='14' height='12' fill='#3a76a4'/><path d='M0 0h14M0 0v12' stroke='#bfe0f7' stroke-width='1.2'/></pattern></defs></svg>`);
+var IS=11,IO=[0,70],CL={w:[`#ede7db`,`url(#p-wa)`,`url(#p-wb)`],g:[`#c4e6fb`,`url(#p-ga)`,`url(#p-gb)`],r:[`#626b77`,`#4d555f`,`#3c434c`],c:[`#d3d8dd`,`#b7bec5`,`#9da5ad`],p:[`#c3cad0`,`#a9b2ba`,`#929ba3`],m:[`#d2dde8`,`#b3c3d2`,`#98aabc`]};
+function pt(X,Y,Z){return (160+IO[0]+(X-Y)*.866*IS).toFixed(1)+`,`+(IO[1]+(X+Y)*.5*IS-Z*IS).toFixed(1)}
+function pg(a,f){return `<polygon points='${a.map(function(p){return pt(p[0],p[1],p[2])}).join(` `)}' fill='${f}' stroke='rgba(20,30,45,.25)' stroke-width='.6'/>`}
+function bx(X,Y,Z,w,d,h,k){var C=CL[k];return pg([[X+w,Y,Z],[X+w,Y+d,Z],[X+w,Y+d,Z+h],[X+w,Y,Z+h]],C[1])+pg([[X,Y+d,Z],[X+w,Y+d,Z],[X+w,Y+d,Z+h],[X,Y+d,Z+h]],C[2])+pg([[X,Y,Z+h],[X+w,Y,Z+h],[X+w,Y+d,Z+h],[X,Y+d,Z+h]],C[0])}
+var BL=[[13,0,78,[[-1,-1,-.2,10,6,.2,`p`],[0,0,0,6,4,3,`w`],[-.4,-.4,3,6.8,4.8,.6,`r`],[.8,.4,3.6,4.4,3.2,.7,`r`],[6,.5,0,2,3,2,`w`],[5.8,.3,2,2.4,3.4,.4,`r`]]],[11,0,76,[[-1,-1,-.2,11,7,.2,`p`],[0,0,0,3,5,4.5,`w`],[-.2,-.2,4.5,3.4,5.4,.4,`r`],[3,0,0,3,5,3.5,`w`],[2.8,-.2,3.5,3.4,5.4,.4,`r`],[6,0,0,3,5,4.5,`w`],[5.8,-.2,4.5,3.4,5.4,.4,`r`]]],[11,0,74,[[-1,-1,-.2,11,7,.2,`p`],[0,0,0,9,5,3,`g`],[-.3,-.3,3,9.6,5.6,.4,`r`],[9,.8,0,1.8,3.4,.3,`m`]]],[7.5,0,96,[[-1,-1,-.2,10,10,.2,`p`],[0,0,0,8,8,2,`w`],[1.5,1.5,2,4.5,4.5,11,`g`],[1.3,1.3,13,4.9,4.9,.5,`r`]]],[10,0,78,[[-1,-1,-.2,14,8,.2,`p`],[0,0,0,11,6,3.5,`m`],[-.3,-.3,3.5,11.6,6.6,.5,`r`],[11,1,0,2,4,2.2,`g`]]],[11,0,70,[[-1,-1,-.2,12,9,.2,`p`],[0,0,0,10,.5,2,`c`],[0,7,0,10,.5,2,`c`],[0,0,0,.5,7.5,2,`c`],[9.5,2.5,0,.8,.8,2.6,`c`],[9.5,4.7,0,.8,.8,2.6,`c`]]]];
+function rd(i){var b=BL[i];IS=b[0];IO=[b[1],b[2]];return `<svg viewBox='0 0 320 180' style='filter:drop-shadow(0 10px 8px rgba(10,30,60,.28))'>`+b[3].map(function(x){return bx(x[0],x[1],x[2],x[3],x[4],x[5],x[6])}).join(``)+`</svg>`}
+var PX=[[`Single-family homes`,`h`,`FLOOR PLAN`,[[`Slab on grade`,`m²`,118,38],[`Wall framing`,`m²`,240,52],[`Roofing`,`m²`,164,42]]],[`Multi-unit housing`,`m`,`TYPICAL FLOOR PLAN`,[[`Concrete`,`m³`,620,185],[`Block walls`,`m²`,1150,46],[`Doors`,`ea`,96,420]]],[`Retail and office fit-outs`,`f`,`FIT-OUT PLAN`,[[`Partitions`,`m`,310,95],[`Ceilings`,`m²`,420,34],[`Doors`,`ea`,24,520]]],[`Mid-rise buildings`,`m`,`TYPICAL FLOOR`,[[`Floor slabs`,`m²`,2400,70],[`Facade`,`m²`,3100,210],[`Windows`,`ea`,210,380]]],[`Warehouses and sheds`,`w`,`ROOF AND FRAMING PLAN`,[[`Slab`,`m²`,4800,36],[`Steel`,`t`,96,2900],[`Cladding`,`m²`,3900,48]]],[`External works`,`x`,`SITE PLAN`,[[`Walls`,`m`,240,150],[`Paving`,`m²`,1300,42],[`Concrete`,`m³`,85,200]]]];
+function mk3(p,i){var it=p[3],tot=0;it.forEach(function(r){tot+=r[2]*r[3]});var S=[[`3D view`,rd(i)],[`Sample drawing`,pl(p[1],p[2])],[`Sample takeoff`,tk(p[1],it)],[`Sample BOQ`,bq(p[0],it)],[`Sample estimate`,es(p[0],tot)]];return `<div class='sl' data-i='0'><span class='lb'>${S[0][0]}</span>`+S.map(function(s,j){return `<div class='s${j?` dc`:` r`}${j?``:` on`}' data-l='${s[0]}'>${s[1]}</div>`}).join(``)+`</div>`}
+[].forEach.call(document.querySelectorAll(`.pj article`),function(a,i){a.insertAdjacentHTML(`afterbegin`,mk3(PX[i],i))});
+/* Photos: loaded live by keyword and rotated daily. Set your own photo URLs in ph() to use your project photos. */
+function ph(k,n){return `<img src='https://loremflickr.com/640/360/${k}/all?lock=${(Math.floor(Date.now()/864e5)+n)%30}' alt='' loading='lazy' referrerpolicy='no-referrer' onerror='this.remove()'>`}
+function kw(p){return ({sh:`shingle,roof`,mt:`metal,roof`,tp:`flat,roof`,cn:`concrete`,br:`brick,wall`,bl:`concrete,block`,st:`steel,beam`,tm:`lumber`,gl:`glass,facade`,tl:`tile,floor`,dw:`drywall`,fb:`office,chair`,ins:`insulation`})[p]}
+function tk(k,it){var c=[`#3db5f0`,`#f5a524`,`#2ecc71`];return `<svg viewBox='0 0 320 180'>${BG}<rect width='320' height='16' fill='#2d3b4e'/><circle cx='10' cy='8' r='3' fill='#ff6b6b'/><circle cx='20' cy='8' r='3' fill='#ffd166'/><circle cx='30' cy='8' r='3' fill='#06d6a0'/><text class='w' x='160' y='11.5' text-anchor='middle' style='font-size:8px'>On-screen takeoff</text><g transform='translate(8,36) scale(.6)'><path d='${D[k]}' fill='url(#p-ht)' stroke='#16304f' stroke-width='2.4'/><path d='${D[k]}' fill='rgba(61,181,240,.4)' stroke='#1f7fc4' stroke-width='3' stroke-dasharray='8 5'/></g><rect x='64' y='84' width='70' height='16' rx='8' fill='#ffd166'/><text x='99' y='95' text-anchor='middle'>${it[0][2].toLocaleString()} ${it[0][1]}</text><rect x='204' y='22' width='112' height='152' fill='#fff' stroke='#cfd6df'/><text x='210' y='36'>Markups</text>`+it.map(function(r,j){return `<rect x='210' y='${46+j*38}' width='8' height='8' fill='${c[j]}'/><text x='224' y='${54+j*38}'>${r[0]}</text><text x='224' y='${66+j*38}' style='font-weight:400'>${r[2].toLocaleString()} ${r[1]}</text>`}).join(``)+`</svg>`}
+function mk2(t){var ms=t[2],it=t[4],S=[],tot=0;it.forEach(function(r){tot+=r[2]*r[3]});ms.forEach(function(m,j){S.push([m[1],`<svg viewBox='0 0 320 180'><rect width='320' height='180' fill='url(#p-${m[0]})'/></svg>`+ph(kw(m[0]),j)])});S.push([`Sample drawing`,pl(t[1],t[3])],[`Sample takeoff`,tk(t[1],it)],[`Sample BOQ`,bq(t[0],it)],[`Sample estimate`,es(t[0],tot)]);return `<div class='sl' data-i='0'><span class='lb'>${S[0][0]}</span>`+S.map(function(s,i){return `<div class='s${i<ms.length?` m`:` dc`}${i?``:` on`}' data-l='${s[0]}'>${s[1]}</div>`}).join(``)+`</div>`}
+function mk3(p,i){var it=p[3],tot=0,H=[[`house,home`,`house,exterior`],[`apartment,building`,`townhouse`],[`storefront,shop`,`office,interior`],[`office,building`,`skyscraper`],[`warehouse`,`industrial,building`],[`fence,wall`,`pavement`]][i];it.forEach(function(r){tot+=r[2]*r[3]});var S=[[`Project photo`,rd(i)+ph(H[0],i)],[`Project photo`,rd(i)+ph(H[1],i+7)],[`Sample drawing`,pl(p[1],p[2])],[`Sample takeoff`,tk(p[1],it)],[`Sample BOQ`,bq(p[0],it)],[`Sample estimate`,es(p[0],tot)]];return `<div class='sl' data-i='0'><span class='lb'>${S[0][0]}</span>`+S.map(function(s,j){return `<div class='s${j<2?` r`:` dc`}${j?``:` on`}' data-l='${s[0]}'>${s[1]}</div>`}).join(``)+`</div>`}
+[].forEach.call(rw,function(r){var o=r.querySelector(`.sl`);if(o)o.remove()});[].forEach.call(rw,function(r,i){r.insertAdjacentHTML(`afterbegin`,mk2(T[i]))});
+[].forEach.call(document.querySelectorAll(`.pj article`),function(a,i){var o=a.querySelector(`.sl`);if(o)o.remove();a.insertAdjacentHTML(`afterbegin`,mk3(PX[i],i))});
+document.head.insertAdjacentHTML(`beforeend`,`<style>.s.m img,.s.r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.ai-b{position:fixed;left:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:12;background:#0c2340;color:#fff;border:2px solid #3db5f0;border-radius:99px;padding:12px 18px;font:600 15px Inter,sans-serif;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.3)}.ai-p{position:fixed;left:20px;bottom:calc(84px + env(safe-area-inset-bottom,0px));width:min(360px,calc(100vw - 40px));max-height:70vh;display:none;flex-direction:column;background:var(--surf);border:1px solid var(--line);border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.3);z-index:13;overflow:hidden}.ai-p.on{display:flex}.ai-h{background:#0c2340;color:#fff;padding:14px 16px;font-weight:700}.ai-m{padding:14px;overflow:auto;flex:1;display:flex;flex-direction:column;gap:8px;min-height:180px}.ai-m div{padding:9px 12px;border-radius:12px;max-width:88%;font-size:15px;line-height:1.45}.ai-m .u{align-self:flex-end;background:#3db5f0;color:#0c2340}.ai-m .a{background:var(--paper);color:var(--text)}.ai-f{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line)}.ai-f input{margin:0;width:auto;flex:1}.ai-f button{padding:0 16px;border:0;border-radius:10px;background:#0c2340;color:#fff;font-weight:600;cursor:pointer}</style>`);
+var AI_URL=``;
+function ans(q){q=q.toLowerCase();var R=[[/takeoff|take-off|quantit/,`A takeoff measures areas, lengths, and counts from your drawings, so every material can be priced accurately.`],[/boq|bill of/,`A BOQ lists every item with its unit, quantity, rate, and amount, trade by trade.`],[/price|cost|quote|how much|rate/,`Cost depends on project size and scope. Send your drawings by email or WhatsApp and we will give you a clear quote.`],[/time|turnaround|deadline|how long|fast/,`Turnaround depends on project size. Tell us your deadline when you send the drawings and we will confirm what is possible.`],[/bid|proposal|subcontract|contractor/,`We prepare bid proposals for contractors and subcontractors: scope, inclusions, exclusions, assumptions, and pricing by trade.`],[/ff&e|ffe|furniture|fixture|equipment/,`FF&E estimates cover furniture, fixtures, and equipment: counts, schedules, and pricing for loose and fixed items.`],[/trade|service|concrete|steel|roof|masonry|millwork|finish|opening|facade|mep|lumber/,`We estimate concrete, steel structures, masonry, lumber and framing, roofing, exterior and facade, openings, millwork, finishes, MEP, and FF&E.`],[/\busa\b|\buk\b|australia|region|country|where/,`We estimate projects for clients in Australia, the USA, and the UK, using the measurement style of each market.`],[/send|drawing|plan|pdf|file/,`Send PDF plans, specifications, any addenda, and a note on the trades you want priced.`],[/contact|email|whatsapp|phone|call/,`Email theaggregatesolutions01@gmail.com or message us on WhatsApp at +92 320 8060880.`]];for(var i=0;i<R.length;i++)if(R[i][0].test(q))return R[i][1];return `I can answer questions about takeoffs, BOQs, estimates, trades, and bids. For anything specific, message us on WhatsApp.`}
+function ask(q){if(AI_URL){return fetch(AI_URL,{method:`POST`,headers:{'Content-Type':`application/json`},body:JSON.stringify({message:q})}).then(function(r){return r.json()}).then(function(j){return j.reply||ans(q)}).catch(function(){return ans(q)})}return Promise.resolve(ans(q))}
+document.body.insertAdjacentHTML(`beforeend`,`<button class='ai-b' id='aib'>Ask a question</button><div class='ai-p' id='aip'><div class='ai-h'>Ask about estimating</div><div class='ai-m' id='aim'><div class='a'>Hello. Ask me about takeoffs, BOQs, estimates, trades, or how to send your drawings.</div></div><div class='ai-f'><input id='aiq' placeholder='Type your question'><button id='ais'>Send</button></div></div>`);
+function say(t,c){var d=document.createElement(`div`);d.className=c;d.textContent=t;aim.appendChild(d);aim.scrollTop=aim.scrollHeight}
+function send(){var q=aiq.value.trim();if(!q)return;say(q,`u`);aiq.value=``;say(`Searching...`,`a`);var t=aim.lastChild;ask(q).then(function(r){t.textContent=r;aim.scrollTop=aim.scrollHeight})}
+aib.onclick=function(){aip.classList.toggle(`on`)};ais.onclick=send;aiq.onkeydown=function(e){if(e.key===`Enter`)send()};
+/* Free assistant: built-in answers first, then a free Wikipedia lookup (no key, no cost). */
+function ans(q){q=q.toLowerCase();var R=[[/^(hi|hello|hey|salam|assalam)/,`Hello! Ask me about takeoffs, BOQs, estimates, trades, or bids.`],[/thank/,`You are welcome. Send your drawings anytime for a quote.`],[/difference|vs |versus/,`A takeoff measures quantities from the drawings. A BOQ lists those quantities as items with units. An estimate adds rates and costs to the BOQ to give a total price.`],[/takeoff|take-off|quantit/,`A takeoff measures areas, lengths, and counts from your drawings, so every material can be priced accurately.`],[/boq|bill of/,`A BOQ (bill of quantities) lists every item with its unit, quantity, rate, and amount, trade by trade.`],[/tpo|membrane|flat roof/,`TPO is a single-ply roofing membrane used on flat or low-slope roofs. We measure roof area, insulation, flashing, and details for it.`],[/millwork|cabinet|casework/,`Millwork covers cabinets, casework, trim, and finish carpentry. We take off lengths, counts, and areas from the drawings and schedules.`],[/ff&e|ffe|furniture|fixture|equipment/,`FF&E estimates cover furniture, fixtures, and equipment: counts, schedules, and pricing for loose and fixed items.`],[/bid|proposal|subcontract|contractor/,`We prepare bid proposals for contractors and subcontractors: scope, inclusions, exclusions, assumptions, and pricing by trade.`],[/price|cost|quote|how much|rate|fee/,`Cost depends on project size and scope. Send your drawings by email or WhatsApp and we will give you a clear quote.`],[/time|turnaround|deadline|how long|fast/,`Turnaround depends on project size. Tell us your deadline when you send the drawings and we will confirm what is possible.`],[/accura|reliab|check/,`Every estimate is prepared with careful takeoffs and cross-checked for accuracy before delivery.`],[/trade|service|concrete|steel|roof|masonry|finish|opening|facade|mep|lumber/,`We estimate concrete, steel structures, masonry, lumber and framing, roofing, exterior and facade, openings, millwork, finishes, MEP, and FF&E.`],[/usa|uk|australia|region|country|where|location/,`We estimate projects for clients in Australia, the USA, and the UK, using the measurement style of each market.`],[/send|drawing|plan|pdf|file|upload/,`Send PDF plans, specifications, any addenda, and a note on the trades you want priced.`],[/who|about|company|aggregate/,`The Aggregate Solutions provides construction estimation, quantity takeoffs, and bid proposals for contractors and subcontractors in Australia, the USA, and the UK.`],[/contact|email|whatsapp|phone|call/,`Email theaggregatesolutions01@gmail.com or message us on WhatsApp at +92 320 8060880.`]];for(var i=0;i<R.length;i++)if(R[i][0].test(q))return R[i][1];return `I can answer questions about takeoffs, BOQs, estimates, trades, and bids. For anything specific, message us on WhatsApp.`}
+function wiki(q){var u=`https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrlimit=1&prop=extracts&exintro=1&explaintext=1&exsentences=3&format=json&origin=*&gsrsearch=`+encodeURIComponent(q);return fetch(u).then(function(r){return r.json()}).then(function(j){var p=j.query&&Object.values(j.query.pages)[0];return p&&p.extract?p.extract+` (Source: Wikipedia, ${p.title})`:null}).catch(function(){return null})}
+function ask(q){if(AI_URL){return fetch(AI_URL,{method:`POST`,headers:{'Content-Type':`application/json`},body:JSON.stringify({message:q})}).then(function(r){return r.json()}).then(function(j){return j.reply||ans(q)}).catch(function(){return ans(q)})}var r=ans(q);if(r.indexOf(`I can answer questions about`)!==0)return Promise.resolve(r);return wiki(q).then(function(w){return w||r})}
+/* Fix 1: real photos searched live on Wikimedia Commons (free, no key), rotated daily. */
+function ph(k,n){return `<img data-q='${k}' data-n='${n}' alt=''>`}
+var QC={};
+function qm(k){var m={'shingle,roof':'asphalt shingle roof','metal,roof':'standing seam metal roof','flat,roof':'flat roof membrane','concrete':'concrete slab construction','brick,wall':'brick wall masonry','concrete,block':'concrete block wall construction','steel,beam':'structural steel frame construction','lumber':'wood framing construction','glass,facade':'glass curtain wall building','tile,floor':'ceramic tile floor','drywall':'drywall installation','office,chair':'office furniture','insulation':'roof insulation installation','house,home':'single family house exterior','house,exterior':'suburban house','apartment,building':'apartment building exterior','townhouse':'townhouses','storefront,shop':'retail storefront','office,interior':'modern office interior','office,building':'office building exterior','skyscraper':'mid-rise building','warehouse':'warehouse building','industrial,building':'industrial building exterior','fence,wall':'concrete boundary wall','pavement':'paving construction'};return m[k]||k.replace(/,/g,' ')}
+function cm(q){if(!QC[q]){QC[q]=fetch('https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|mime&iiurlwidth=800&format=json&origin=*&gsrsearch='+encodeURIComponent(q+' filetype:bitmap')).then(function(r){return r.json()}).then(function(j){return Object.values((j.query||{}).pages||{}).sort(function(a,b){return a.index-b.index}).map(function(p){return p.imageinfo&&p.imageinfo[0]}).filter(function(i){return i&&/jpeg/.test(i.mime)&&i.thumburl})}).catch(function(){return []})}return QC[q]}
+function loadPh(){[].forEach.call(document.querySelectorAll('img[data-q]'),function(im){cm(qm(im.dataset.q)).then(function(a){if(!a.length){im.remove();return}var x=a[(Math.floor(Date.now()/864e5)+im.dataset.n*3)%a.length];im.onerror=function(){im.remove()};im.src=x.thumburl;im.insertAdjacentHTML('afterend','<small class="cr">Photo: Wikimedia Commons</small>')})})}
+document.head.insertAdjacentHTML('beforeend','<style>.cr{position:absolute;right:8px;bottom:6px;z-index:2;font:500 10px Inter,sans-serif;color:#fff;background:rgba(0,0,0,.55);padding:2px 6px;border-radius:6px}</style>');
+/* Fix 2: chat gives relevant answers only; Wikipedia is used only for what-is questions. */
+function ans(q){q=q.toLowerCase();var R=[[/^(hi|hello|hey|salam|assalam)/,'Hello! Ask me about takeoffs, BOQs, estimates, trades, or bids.'],[/thank/,'You are welcome. Send your drawings anytime for a quote.'],[/difference|vs |versus/,'A takeoff measures quantities from the drawings. A BOQ lists those quantities as items with units. An estimate adds rates and costs to the BOQ to give a total price.'],[/takeoff|take-off|quantit/,'A takeoff measures areas, lengths, and counts from your drawings, so every material can be priced accurately.'],[/boq|bill of/,'A BOQ (bill of quantities) lists every item with its unit, quantity, rate, and amount, trade by trade.'],[/tpo|membrane|flat roof/,'TPO is a single-ply roofing membrane used on flat or low-slope roofs. We measure roof area, insulation, flashing, and details for it.'],[/millwork|cabinet|casework/,'Millwork covers cabinets, casework, trim, and finish carpentry. We take off lengths, counts, and areas from the drawings and schedules.'],[/ff&e|ffe|furniture|fixture|equipment/,'FF&E estimates cover furniture, fixtures, and equipment: counts, schedules, and pricing for loose and fixed items.'],[/deliver|quick|soon|urgent|rush|jaldi|fast|how long|turnaround|deadline|time/,'Turnaround depends on project size and scope. Tell us your deadline when you send the drawings and we will confirm what is possible.'],[/bid|proposal|subcontract|contractor/,'Yes, we prepare bid proposals for contractors and subcontractors: scope, inclusions, exclusions, assumptions, and pricing by trade. Send your drawings and deadline by email or WhatsApp.'],[/price|cost|quote|how much|rate|fee|qeemat/,'Cost depends on project size and scope. Send your drawings by email or WhatsApp and we will give you a clear quote.'],[/accura|reliab|check/,'Every estimate is prepared with careful takeoffs and cross-checked for accuracy before delivery.'],[/trade|service|concrete|steel|roof|masonry|finish|opening|facade|mep|lumber/,'We estimate concrete, steel structures, masonry, lumber and framing, roofing, exterior and facade, openings, millwork, finishes, MEP, and FF&E.'],[/usa|uk|australia|region|country|where|location/,'We estimate projects for clients in Australia, the USA, and the UK, using the measurement style of each market.'],[/send|drawing|plan|pdf|file|upload/,'Send PDF plans, specifications, any addenda, and a note on the trades you want priced.'],[/who|about|company|aggregate/,'The Aggregate Solutions provides construction estimation, quantity takeoffs, and bid proposals for contractors and subcontractors in Australia, the USA, and the UK.'],[/contact|email|whatsapp|phone|call/,'Email theaggregatesolutions01@gmail.com or message us on WhatsApp at +92 320 8060880.']];for(var i=0;i<R.length;i++)if(R[i][0].test(q))return R[i][1];return 'I am not sure about that one. For a clear answer, please message our team on WhatsApp at +92 320 8060880 or email theaggregatesolutions01@gmail.com.'}
+function wiki(q){var t=q.replace(/^(what is|what are|what's|define|meaning of|explain)\s+(a |an |the )?/i,'').replace(/[?.!]+$/,'').trim();return fetch('https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrlimit=1&prop=extracts&exintro=1&explaintext=1&exsentences=3&format=json&origin=*&gsrsearch='+encodeURIComponent(t+' construction')).then(function(r){return r.json()}).then(function(j){var p=j.query&&Object.values(j.query.pages)[0],x=p&&p.extract?p.extract.replace(/\s+/g,' '):'';return x&&!/[\u0400-\u9fff]/.test(x)?x+' (Source: Wikipedia, '+p.title+')':null}).catch(function(){return null})}
+function ask(q){if(AI_URL){return fetch(AI_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:q})}).then(function(r){return r.json()}).then(function(j){return j.reply||ans(q)}).catch(function(){return ans(q)})}var r=ans(q);if(!/^I am not sure/.test(r))return Promise.resolve(r);if(!/^(what is|what are|what's|define|meaning of|explain)/i.test(q.trim()))return Promise.resolve(r);return wiki(q).then(function(w){return w||r})}
+/* Photo fix: use an allowed thumbnail size (960), retry with the original and the next photo, and show a status line in the footer. */
+function cm(q){if(!QC[q]){QC[q]=fetch('https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url|mime&iiurlwidth=960&format=json&origin=*&gsrsearch='+encodeURIComponent(q+' filetype:bitmap')).then(function(r){return r.json()}).then(function(j){return Object.values((j.query||{}).pages||{}).sort(function(a,b){return a.index-b.index}).map(function(p){return p.imageinfo&&p.imageinfo[0]}).filter(function(i){return i&&/jpeg/.test(i.mime)&&i.thumburl})}).catch(function(){return []})}return QC[q]}
+function pst(k){var s=window.PS=window.PS||{ok:0,bad:0};s[k]++;var e=document.getElementById('ps');if(!e){document.querySelector('.ft small').insertAdjacentHTML('beforeend',' <span id="ps"></span>');e=document.getElementById('ps')}e.textContent=' | Photos loaded: '+s.ok+', failed: '+s.bad}
+function loadPh(){[].forEach.call(document.querySelectorAll('img[data-q]'),function(im){if(im.dataset.d)return;im.dataset.d=1;cm(qm(im.dataset.q)).then(function(a){if(!a.length){pst('bad');im.remove();return}var b=Math.floor(Date.now()/864e5)+im.dataset.n*3,t=0;function nx(){if(t>=4){pst('bad');im.remove();return}var x=a[(b+Math.floor(t/2))%a.length];im.src=t%2?x.url:x.thumburl;t++}im.onerror=nx;im.onload=function(){pst('ok');if(!im.nextSibling||im.nextSibling.className!=='cr')im.insertAdjacentHTML('afterend','<small class="cr">Photo: Wikimedia Commons</small>')};nx()})})}
+document.head.insertAdjacentHTML('beforeend','<style>.s.m::after{display:none}</style>');
+loadPh();
+var tx=0;document.addEventListener(`touchstart`,function(e){tx=e.touches[0].clientX},{passive:true});
+document.addEventListener(`touchend`,function(e){var el=e.target.closest&&e.target.closest(`.sl`);if(el&&Math.abs(e.changedTouches[0].clientX-tx)>40)go(el)});
+var io=window.IntersectionObserver?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add(`in`);io.unobserve(e.target)}})},{threshold:.12}):null;
+function obs(){[].forEach.call(document.querySelectorAll(`.page.on .rv:not(.in)`),function(el){io?io.observe(el):el.classList.add(`in`)})}
+[].forEach.call(document.querySelectorAll(`.page .head,.cols>div,.steps div,.mk div,.row,.pj article,.band,.contact>*,.page h2`),function(el,i){el.classList.add(`rv`);el.style.transitionDelay=(i%4)*80+`ms`});
+obs();addEventListener(`hashchange`,function(){setTimeout(obs,60)});document.addEventListener(`click`,function(){setTimeout(obs,80)});
+</script>
+</body>
+</html>
