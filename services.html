@@ -315,6 +315,13 @@ var io=window.IntersectionObserver?new IntersectionObserver(function(es){es.forE
 function obs(){[].forEach.call(document.querySelectorAll(`.page.on .rv:not(.in)`),function(el){io?io.observe(el):el.classList.add(`in`)})}
 [].forEach.call(document.querySelectorAll(`.page .head,.cols>div,.steps div,.mk div,.row,.pj article,.band,.contact>*,.page h2`),function(el,i){el.classList.add(`rv`);el.style.transitionDelay=(i%4)*80+`ms`});
 obs();addEventListener(`hashchange`,function(){setTimeout(obs,60)});document.addEventListener(`click`,function(){setTimeout(obs,80)});
+
+/* Photo loader v3: filtered search, then unfiltered, then plain search. Add ?debug=1 to a page address to see photo counts in the footer. */
+function pst(k){if(location.search.indexOf('debug')<0)return;var s=window.PS=window.PS||{ok:0,bad:0};s[k]++;var e=document.getElementById('ps');if(!e){document.querySelector('.ft small').insertAdjacentHTML('beforeend',' <span id="ps"></span>');e=document.getElementById('ps')}e.textContent=' | Photos loaded: '+s.ok+', failed: '+s.bad}
+function cm(q){if(!QC[q]){var U=function(x){return 'https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url|mime'+x+'&iiurlwidth=960&format=json&origin=*&gsrsearch='+encodeURIComponent(q+' filetype:bitmap')};
+function rl(j){return Object.values((j.query||{}).pages||{}).sort(function(a,b){return a.index-b.index}).map(function(p){return p.imageinfo&&p.imageinfo[0]}).filter(function(i){return i&&/jpeg/.test(i.mime)&&i.thumburl})}
+function good(i){try{var m=i.extmetadata||{},d=String((m.DateTimeOriginal||m.DateTime||{}).value||''),y=(d.match(/(19|20)[0-9][0-9]/)||[])[0],c=String((m.Categories||{}).value||'');return !/black and white|monochrome|sepia|vintage|postcard/i.test(c)&&!(y&&+y<2008)}catch(e){return true}}
+QC[q]=fetch(U('|extmetadata&iiextmetadatafilter=DateTimeOriginal|DateTime|Categories')).then(function(r){return r.json()}).then(function(j){var a=rl(j),g=a.filter(good);return g.length?g:a}).catch(function(){return []}).then(function(a){return a.length?a:fetch(U('')).then(function(r){return r.json()}).then(rl).catch(function(){return []})})}return QC[q]}
 </script>
 </body>
 </html>
