@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://theaggregatesolutions.github.io/The-Aggregate-Solutions/sitemap.xml
